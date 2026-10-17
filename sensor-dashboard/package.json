@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "test": "node ../web/node_modules/vitest/vitest.mjs run --config vitest.config.mjs",
-    "dev": "vite --port 5174",
-    "build": "vite build",
+    "dev": "node init && vite --port 5174",
+    "build": "node init && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
